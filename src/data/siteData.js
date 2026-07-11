@@ -1,0 +1,193 @@
+export const siteData = {
+  businessName: "Shan Car Rental",
+  contact: {
+    phone: "9422640884",
+    phoneDisplay: "+91 9422640884",
+    whatsapp: "9422640884",
+    whatsappLink: "https://wa.me/919422640884",
+    email: "sushant.kotkar12@gmail.com",
+    address: "923/23, Near Rashtoli Temple, Socorro, Porvorim, Bardez, Goa",
+    addressShort: "Porvorim, Goa",
+    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3843.8340156828555!2d73.818816!3d15.545192!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfeb3c33ab46df%3A0xe9f7ee3f2ec4df3e!2sSocorro%2C%20Porvorim%2C%20Goa!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+  },
+  services: [
+    { id: "airport-pickup", name: "Airport Pickup", desc: "Premium pickup service from Mopa (GOX) or Dabolim (GOI) airports." },
+    { id: "airport-drop", name: "Airport Drop", desc: "Reliable, on-time drop-off service at any Goa airport." },
+    { id: "local-rental", name: "Local Car Rental", desc: "Rent a luxury car to cruise around Goa's top beaches and sights." },
+    { id: "full-day", name: "Full Day Car Rental", desc: "Unlimited luxury exploration with a 24-hour car booking." },
+    { id: "half-day", name: "Half Day Car Rental", desc: "Convenient 12-hour booking for short itineraries." },
+    { id: "hourly", name: "Hourly Car Rental", desc: "Flexible hourly options for quick business or personal errands." },
+    { id: "corporate", name: "Corporate Car Rental", desc: "Elite travel solutions for executive clients and business events." },
+    { id: "long-term", name: "Long-Term Car Rental", desc: "Convenient weekly car rentals with discounted luxury tariffs." },
+    { id: "monthly", name: "Monthly Car Rental", desc: "Extended monthly subscriptions for prolonged stays in Goa." },
+    { id: "outstation", name: "Outstation Car Rental", desc: "Travel beyond Goa borders with premium comfort and absolute safety." },
+    { id: "wedding", name: "Wedding Car Rental", desc: "Make your special day grand with our decorated luxury vehicles." },
+    { id: "chauffeur", name: "Chauffeur Driven Cars", desc: "Sit back and relax with our professional, certified local drivers." }
+  ],
+  whyChooseUs: [
+    { title: "Safe & Reliable", desc: "Fully certified vehicles with rigorous safety checks and background-verified drivers." },
+    { title: "Well Maintained Cars", desc: "Our vehicles go through regular diagnostics and deep detailing before every trip." },
+    { title: "Best Price", desc: "Premium travel experiences tailored for maximum value with no hidden costs." },
+    { title: "24×7 Service", desc: "Round-the-clock roadside assistance and customer care for peace of mind." },
+    { title: "Professional Drivers", desc: "Polite, punctual, and highly experienced drivers who know Goa inside out." },
+    { title: "Clean Vehicles", desc: "100% sanitized, clean interiors and fresh air conditioning for absolute comfort." },
+    { title: "Comfortable Journey", desc: "Luxury shock-absorption and soft suspension setups for all terrain travels." },
+    { title: "On-Time Pickup", desc: "Zero delay guarantee. We respect your schedule and arrive before time." },
+    { title: "Transparent Pricing", desc: "What you see is what you pay. Simple, honest rental rates every single time." }
+  ],
+  bookingSteps: [
+    { id: 1, name: "Choose Vehicle", desc: "Select your preferred premium model from our luxury showroom fleet." },
+    { id: 2, name: "Select Date", desc: "Pick your rental start and end dates along with any pickup options." },
+    { id: 3, name: "Confirm Booking", desc: "Verify details and secure your reservation with zero complex paperwork." },
+    { id: 4, name: "Pickup Car", desc: "Collect the vehicle keys from your airport terminal or preferred hotel lobby." },
+    { id: 5, name: "Enjoy Ride", desc: "Drive luxury across Goa's scenic coastlines and winding roads." },
+    { id: 6, name: "Return Vehicle", desc: "Handover keys with absolute convenience at your preferred final drop location." }
+  ],
+  stats: [
+    { number: "1000+", label: "Happy Customers", suffix: "+" },
+    { number: "100+", label: "Corporate Clients", suffix: "+" },
+    { number: "24/7", label: "Roadside Support", suffix: "" },
+    { number: "100%", label: "Satisfaction Rate", suffix: "" }
+  ],
+  faqs: [
+    {
+      q: "How can I book a car with Shan Car Rental?",
+      a: "Booking is extremely simple! You can click the 'Book Now' button to fill our online booking request, connect directly via WhatsApp, or call us at 9422640884. We will lock in your dates and vehicle choice immediately."
+    },
+    {
+      q: "Do you provide airport pickup and drop services?",
+      a: "Yes, absolutely. We provide 24/7 airport pickup and drop services at both Goa International Airport (Dabolim - GOI) and Manohar International Airport (Mopa - GOX). Your driver will await you in the arrivals area."
+    },
+    {
+      q: "Can I rent a vehicle on a monthly or long-term basis?",
+      a: "Yes! We offer custom discounted rates for long-term rentals and monthly subscriptions. Please contact us via phone or WhatsApp to discuss special long-term packages."
+    },
+    {
+      q: "Do you provide professional drivers or self-drive options?",
+      a: "We specialize in both options. You can choose a self-drive rental to explore at your own pace, or opt for our premium chauffeur service with professional, polite local drivers."
+    },
+    {
+      q: "Is fuel included in the rental cost?",
+      a: "Usually, our rentals are provided on a fuel-to-fuel basis. The car will be handed over with a set level of fuel, and we expect it to be returned with the same level. Custom fuel-inclusive packages are available for corporate and wedding bookings."
+    },
+    {
+      q: "Can I complete my booking entirely via WhatsApp?",
+      a: "Yes! Over 80% of our luxury clients prefer WhatsApp for its speed and convenience. Click any of the WhatsApp buttons on our site, specify your vehicle and dates, and our executive will confirm your booking in under 5 minutes."
+    }
+  ],
+  testimonials: [
+    {
+      name: "Aaditya Sen",
+      role: "Mumbai (Frequent Traveler)",
+      stars: 5,
+      comment: "Rented the Mahindra Thar for our family trip to South Goa. The car was spotless, drove like a dream, and the delivery at Mopa airport was flawless. Highly recommended!"
+    },
+    {
+      name: "Sarah Fernandes",
+      role: "Corporate Client, Tech Mahindra",
+      stars: 5,
+      comment: "Superb corporate car rental service in Goa. We booked two Innova Crystas for our VIP delegates. Extremely professional drivers, on-time pickups, and top-tier maintenance."
+    },
+    {
+      name: "Rahul Mehra",
+      role: "Delhi",
+      stars: 5,
+      comment: "The best rental agency in Goa! The Baleno was super fuel efficient and clean. Sushant and his team made the booking process incredibly smooth via WhatsApp."
+    },
+    {
+      name: "Priyanka Joshi",
+      role: "Pune",
+      stars: 5,
+      comment: "Exceptional service. Our flight was delayed by 3 hours, but the Shan Car Rental team was waiting patiently at Dabolim airport. The Fronx we rented was brand new!"
+    }
+  ],
+  gallery: [
+    { title: "Baleno Cruise", category: "Baleno", image: "/src/assets/images/gallery_baleno.png" },
+    { title: "Ertiga Group Trip", category: "Ertiga", image: "/src/assets/images/gallery_ertiga.png" },
+    { title: "Thar Adventure", category: "Thar", image: "/src/assets/images/gallery_thar.png" },
+    { title: "Innova VIP Service", category: "Innova", image: "/src/assets/images/gallery_innova.png" },
+    { title: "Fronx Beach Sunset", category: "Fronx", image: "/src/assets/images/gallery_fronx.png" },
+    { title: "Airport Pickup Elite", category: "Airport Pickup", image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=800&auto=format&fit=crop" },
+    { title: "Corporate Delegation", category: "Corporate Rentals", image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=80&w=800&auto=format&fit=crop" },
+    { title: "Premium Interior Detail", category: "Luxury Interior", image: "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=800&auto=format&fit=crop" },
+    { title: "Scenic Goa Coastal Roads", category: "Goa Roads", image: "https://images.unsplash.com/photo-1540206395-68808572332f?q=80&w=800&auto=format&fit=crop" },
+    { title: "Night Cruise Experience", category: "Night Drive", image: "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=800&auto=format&fit=crop" }
+  ],
+  fleet: [
+    {
+      id: "maruti-baleno",
+      name: "Maruti Suzuki Baleno",
+      type: "Premium Hatchback",
+      seats: 5,
+      bags: 2,
+      transmission: "Manual / Automatic",
+      fuel: "Petrol",
+      ac: "Climate Control AC",
+      idealFor: ["Couples", "City Travel", "Airport Pickup"],
+      desc: "A sleek, modern hatchback with smart premium features, spacious cabins, and highly efficient driving metrics. Ideal for navigating Goa's narrow historic streets and busy beach roads with ease.",
+      price: "₹2,000",
+      image: "/src/assets/images/car_baleno.png",
+      tag: "Popular"
+    },
+    {
+      id: "maruti-ertiga",
+      name: "Maruti Suzuki Ertiga",
+      type: "Premium MPV",
+      seats: 7,
+      bags: 3,
+      transmission: "Manual / Automatic",
+      fuel: "Petrol / CNG",
+      ac: "Dual Zone Climate Control",
+      idealFor: ["Family Trips", "Airport Transfers", "Group Travel"],
+      desc: "The ultimate choice for family vacations and group retreats. Spaciously designed with comfortable 3-row seating, rear AC vents, and high luggage capacity for long journeys.",
+      price: "₹3,000",
+      image: "/src/assets/images/car_ertiga.png",
+      tag: "Best Seller"
+    },
+    {
+      id: "mahindra-thar",
+      name: "Mahindra Thar",
+      type: "Luxury SUV (4x4)",
+      seats: 4,
+      bags: 2,
+      transmission: "Automatic / Manual",
+      fuel: "Diesel / Petrol",
+      ac: "Powerful AC",
+      idealFor: ["Adventure", "Goa Beach Trips", "Weekend Drives"],
+      desc: "Embrace the ultimate Goan adventure with this iconic, rugged off-road machine. With towering road presence, convertible/hard-top options, and heavy-duty 4x4 capability.",
+      price: "₹4,000",
+      image: "/src/assets/images/car_thar.png",
+      tag: "Trending"
+    },
+    {
+      id: "toyota-innova-crysta",
+      name: "Toyota Innova Crysta",
+      type: "Premium MPV",
+      seats: 7,
+      bags: 4,
+      transmission: "Automatic / Manual",
+      fuel: "Diesel",
+      ac: "Rear Auto AC with Controls",
+      idealFor: ["Corporate Travel", "Family Tours", "VIP Guests"],
+      desc: "World-class luxury and unparalleled highway stability. Specially preferred by corporate teams, VIP guests, and large families who demand high-end suspension, leather seats, and premium isolation.",
+      price: "₹4,500",
+      image: "/src/assets/images/car_innova.png",
+      tag: "VIP Choice"
+    },
+    {
+      id: "maruti-fronx",
+      name: "Maruti Suzuki Fronx",
+      type: "Premium Crossover SUV",
+      seats: 5,
+      bags: 3,
+      transmission: "Automatic / Manual",
+      fuel: "Petrol",
+      ac: "Automatic Climate Control",
+      idealFor: ["City Ride", "Business Travel", "Goa Sightseeing"],
+      desc: "A bold, modern crossover SUV combining a sporty design with advanced driving tech. Loaded with a heads-up display, 360-degree camera assistance, and responsive turbocharged performance.",
+      price: "₹2,500",
+      image: "/src/assets/images/car_fronx.png",
+      tag: "New Arrival"
+    }
+  ]
+};
