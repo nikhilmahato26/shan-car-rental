@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Phone, Calendar, MessageCircle, ArrowRight, Instagram } from 'lucide-react';
+import { Phone, Calendar, MessageCircle, ArrowRight } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { siteData } from '../../data/siteData';
 
@@ -100,7 +100,11 @@ export default function Hero() {
               rel="noopener noreferrer"
               className="border border-white/20 hover:border-gold bg-white/5 hover:bg-gold/5 text-white font-button text-xs font-bold tracking-widest px-8 py-4 rounded uppercase transition-all duration-300 flex items-center space-x-2 backdrop-blur-sm"
             >
-              <Instagram size={14} className="text-gold" />
+              <svg className="w-3.5 h-3.5 stroke-gold fill-none" strokeWidth="2" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
               <span>Instagram</span>
             </a>
 
