@@ -5,9 +5,7 @@ import { siteData } from '../../data/siteData';
 
 // Import images from assets
 import lobbyBg from '../../assets/images/hero_lobby_bg.png';
-import carLeft from '../../assets/images/car_baleno.png';
-import carCenter from '../../assets/images/car_thar.png';
-import carRight from '../../assets/images/car_ertiga.png';
+import heroFleet from '../../assets/images/fleet.jpeg';
 
 export default function Hero() {
   const navigate = useNavigate();
@@ -158,48 +156,24 @@ export default function Hero() {
         </motion.div>
       </div>
 
-      {/* Cinematic Showcase of Overlapping Cars on Reflection Floor */}
-      <div className="relative z-10 w-full reflection-floor pt-10 pb-4 overflow-hidden mt-12 lg:mt-8">
-        <div className="max-w-6xl mx-auto px-6 relative h-[250px] md:h-[380px] flex items-end justify-center">
-          
-          {/* Left Car (Baleno) - Slides from left */}
-          <motion.div
-            initial={{ opacity: 0, x: -150, rotate: 10, scale: 0.85 }}
-            animate={{ opacity: 1, x: -70, rotate: 5, scale: 0.95 }}
-            transition={{ duration: 1, delay: 0.6 }}
-            className="absolute left-[8%] md:left-[18%] bottom-[5%] w-[45%] md:w-[35%] pointer-events-none origin-bottom-left"
-            style={{ zIndex: 11 }}
-          >
-            <img src={carLeft} alt="Premium Hatchback" className="w-full h-auto drop-shadow-[0_15px_15px_rgba(0,0,0,0.8)]" />
-            <div className="absolute inset-0 bg-gradient-to-t from-luxuryBlack/60 to-transparent" />
-          </motion.div>
-
-          {/* Right Car (Ertiga) - Slides from right */}
-          <motion.div
-            initial={{ opacity: 0, x: 150, rotate: -10, scale: 0.85 }}
-            animate={{ opacity: 1, x: 70, rotate: -5, scale: 0.95 }}
-            transition={{ duration: 1, delay: 0.6 }}
-            className="absolute right-[8%] md:right-[18%] bottom-[5%] w-[45%] md:w-[35%] pointer-events-none origin-bottom-right"
-            style={{ zIndex: 11 }}
-          >
-            <img src={carRight} alt="Premium MPV" className="w-full h-auto drop-shadow-[0_15px_15px_rgba(0,0,0,0.8)]" />
-            <div className="absolute inset-0 bg-gradient-to-t from-luxuryBlack/60 to-transparent" />
-          </motion.div>
-
-          {/* Center Car (Thar) - Rises from center */}
-          <motion.div
-            initial={{ opacity: 0, y: 100, scale: 0.9 }}
-            animate={{ opacity: 1, y: 0, scale: 1.05 }}
-            transition={{ duration: 1, delay: 0.8 }}
-            className="absolute bottom-0 w-[55%] md:w-[42%] pointer-events-none"
-            style={{ zIndex: 12 }}
-          >
-            <img src={carCenter} alt="Luxury SUV Thar" className="w-full h-auto drop-shadow-[0_20px_25px_rgba(0,0,0,0.9)]" />
-            <div className="absolute inset-0 bg-gradient-to-t from-luxuryBlack/40 to-transparent" />
-          </motion.div>
-
-        </div>
-      </div>
+      {/* Fleet Showcase Image — Full Width with Preserved Aspect Ratio */}
+      <motion.div
+        initial={{ opacity: 0, y: 40 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1, delay: 0.7 }}
+        className="relative z-10 w-full mt-10 lg:mt-6"
+      >
+        {/* Top fade into dark hero bg */}
+        <div className="absolute top-0 left-0 right-0 h-10 bg-gradient-to-b from-luxuryBlack/60 to-transparent z-10 pointer-events-none" />
+        <img
+          src={heroFleet}
+          alt="Shan Car Rental Fleet — Baleno, Ertiga, Thar, Innova Crysta, Fronx"
+          className="w-full h-auto object-contain block"
+          style={{ aspectRatio: '3 / 1' }}
+        />
+        {/* Bottom fade to seamlessly blend into next section */}
+        <div className="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-luxuryBlack to-transparent pointer-events-none" />
+      </motion.div>
     </section>
   );
 }
