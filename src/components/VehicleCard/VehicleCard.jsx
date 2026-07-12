@@ -42,13 +42,14 @@ export default function VehicleCard({ car }) {
       {/* Vehicle Info */}
       <div className="p-6 flex-grow flex flex-col justify-between">
         <div>
-          <div className="flex justify-between items-start mb-2">
+          <div className="flex justify-between items-start mb-2 gap-4">
             <span className="text-[10px] font-button uppercase tracking-widest text-gold font-bold">
               {car.type}
             </span>
-            <span className="text-sm font-heading font-semibold text-gold">
-              {car.price} <span className="text-[10px] text-luxuryBlack/60 font-body font-normal">/ Day</span>
-            </span>
+            <div className="flex flex-col items-end text-xs font-bold text-gold font-heading leading-tight">
+              <span>Manual: ₹{car.priceManual.toLocaleString('en-IN')}/d</span>
+              <span className="mt-0.5">Auto: ₹{car.priceAutomatic.toLocaleString('en-IN')}/d</span>
+            </div>
           </div>
 
           <h3 className="text-lg md:text-xl font-heading font-bold text-luxuryBlack mb-3">

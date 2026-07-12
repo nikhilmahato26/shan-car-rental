@@ -55,14 +55,21 @@ export default function Navbar() {
         <Link
           to="/"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="flex flex-col"
+          className="flex items-center space-x-3 group"
         >
-          <span className="font-heading text-xl md:text-2xl font-bold tracking-[0.2em] text-white">
-            SHAN
-          </span>
-          <span className="font-button text-[8px] md:text-[9px] tracking-[0.4em] text-gold font-semibold -mt-1 uppercase">
-            Car Rental
-          </span>
+          <img
+            src="/src/assets/images/logo.jpg"
+            alt="Shan Car Rental Logo"
+            className="w-20 h-20 rounded-full border border-gold/30 object-cover group-hover:border-gold transition-colors duration-300"
+          />
+          <div className="flex flex-col">
+            <span className="font-heading text-lg md:text-xl font-bold tracking-[0.2em] text-white leading-tight">
+              SHAN
+            </span>
+            <span className="font-button text-[8px] md:text-[9px] tracking-[0.35em] text-gold font-semibold uppercase -mt-0.5">
+              Car Rental
+            </span>
+          </div>
         </Link>
 
         {/* Desktop Links */}

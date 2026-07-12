@@ -49,7 +49,7 @@ export default function Hero() {
           >
             <span className="w-1.5 h-1.5 bg-gold rounded-full animate-ping"></span>
             <span className="text-[10px] font-button uppercase tracking-[0.25em] text-gold font-semibold">
-              Now Available Across Goa
+              Trusted Car Rental Company
             </span>
           </motion.div>
 
@@ -69,7 +69,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-base md:text-xl text-mutedText mt-6 font-body font-light leading-relaxed"
           >
-            Experience Goa with unmatched sophistication. Indulge in our ultra-premium fleet of meticulously maintained vehicles, featuring standard airport pickup/drop, corporate leases, and tailored luxury wedding rentals.
+            Enjoy your comfortable trip with Shan car rental company. Experience Goa with unmatched sophistication. Indulge in our ultra-premium fleet of meticulously maintained vehicles, featuring standard airport pickup/drop, corporate leases, and tailored luxury wedding rentals.
           </motion.p>
 
           <motion.div

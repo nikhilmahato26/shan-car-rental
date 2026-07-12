@@ -86,9 +86,17 @@ export default function VehicleDetails() {
               <h1 className="text-3xl md:text-5xl font-bold font-heading text-luxuryBlack mt-2">
                 {car.name}
               </h1>
-              <div className="flex items-end space-x-2 mt-4">
-                <span className="text-2xl font-heading font-extrabold text-gold">{car.price}</span>
-                <span className="text-xs text-luxuryBlack/60 font-body pb-1">/ Per 24 Hours</span>
+              <div className="grid grid-cols-2 gap-4 max-w-sm mt-4 bg-white/40 border border-gold/15 p-3 rounded-lg">
+                <div className="text-center border-r border-gold/10 pr-2">
+                  <span className="text-[9px] font-button uppercase tracking-widest text-luxuryBlack/50 font-bold block mb-1">Manual</span>
+                  <span className="text-lg font-heading font-extrabold text-gold">₹{car.priceManual.toLocaleString('en-IN')}</span>
+                  <span className="text-[9px] text-luxuryBlack/60 font-body block">/ Per 24 Hrs</span>
+                </div>
+                <div className="text-center pl-2">
+                  <span className="text-[9px] font-button uppercase tracking-widest text-luxuryBlack/50 font-bold block mb-1">Automatic</span>
+                  <span className="text-lg font-heading font-extrabold text-gold">₹{car.priceAutomatic.toLocaleString('en-IN')}</span>
+                  <span className="text-[9px] text-luxuryBlack/60 font-body block">/ Per 24 Hrs</span>
+                </div>
               </div>
             </div>
 

@@ -29,17 +29,28 @@ export default function Footer() {
         
         {/* About & Branding Column */}
         <div className="space-y-6">
-          <Link to="/" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="flex flex-col">
-            <span className="font-heading text-2xl font-bold tracking-[0.2em] text-white">
-              SHAN
-            </span>
-            <span className="font-button text-[9px] tracking-[0.45em] text-gold font-semibold -mt-1 uppercase">
-              Car Rental
-            </span>
+          <Link to="/" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="flex items-center space-x-3 group">
+            <img
+              src="/src/assets/images/logo.jpg"
+              alt="Shan Car Rental Logo"
+              className="w-12 h-12 rounded-full border border-gold/30 object-cover group-hover:border-gold transition-colors duration-300"
+            />
+            <div className="flex flex-col">
+              <span className="font-heading text-xl font-bold tracking-[0.2em] text-white leading-tight">
+                SHAN
+              </span>
+              <span className="font-button text-[9px] tracking-[0.35em] text-gold font-semibold uppercase -mt-0.5">
+                Car Rental
+              </span>
+            </div>
           </Link>
           
           <p className="text-xs md:text-sm text-mutedText font-body font-light leading-relaxed max-w-sm">
-            Providing premium luxury car rental services across Goa since 2018. Meticulously clean showroom vehicles, transparent pricing, and 24×7 customer service.
+            Enjoy your comfortable trip with Shan car rental company. Providing premium luxury car rental services across Goa since 2018. Meticulously clean showroom vehicles, transparent pricing, and 24×7 customer service.
+          </p>
+
+          <p className="text-[10px] text-gold font-button font-bold tracking-widest uppercase">
+            ★ Trusted Car Rental Company
           </p>
 
           <div className="flex items-center space-x-4 pt-2">

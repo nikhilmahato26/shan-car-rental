@@ -23,6 +23,7 @@ export default function Booking() {
     pickupLocation: 'Manohar International Airport (Mopa - GOX)',
     returnLocation: 'Manohar International Airport (Mopa - GOX)',
     driverType: 'self-drive', // self-drive or chauffeur
+    transmission: 'manual', // manual or automatic
     name: '',
     phone: '',
     email: '',
@@ -48,9 +49,9 @@ export default function Booking() {
       const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24)) || 1;
       setDaysCount(diffDays);
       
-      // Parse numerical rate (e.g. ₹3,000 -> 3000)
-      const numericPrice = parseInt(selectedCar.price.replace(/[^\d]/g, ''), 10);
-      let total = numericPrice * diffDays;
+      // Parse numerical rate based on transmission selection
+      const rate = bookingDetails.transmission === 'automatic' ? selectedCar.priceAutomatic : selectedCar.priceManual;
+      let total = rate * diffDays;
       
       // Add standard chauffeur premium if chosen
       if (bookingDetails.driverType === 'chauffeur') {
@@ -62,7 +63,7 @@ export default function Booking() {
       setDaysCount(0);
       setEstimatedCost(0);
     }
-  }, [bookingDetails.pickupDate, bookingDetails.returnDate, selectedCar, bookingDetails.driverType]);
+  }, [bookingDetails.pickupDate, bookingDetails.returnDate, selectedCar, bookingDetails.driverType, bookingDetails.transmission]);
 
   const handleChange = (e) => {
     setBookingDetails({ ...bookingDetails, [e.target.name]: e.target.value });
@@ -77,6 +78,7 @@ export default function Booking() {
     const textMessage = `*SHAN CAR RENTAL BOOKING REQUEST*\n` +
       `----------------------------------------\n` +
       `🚘 *Vehicle:* ${carName}\n` +
+      `⚙️ *Transmission:* ${bookingDetails.transmission === 'automatic' ? 'Automatic' : 'Manual'}\n` +
       `💼 *Service:* ${siteData.services.find(s => s.id === bookingDetails.service)?.name || bookingDetails.service}\n` +
       `🔑 *Type:* ${bookingDetails.driverType === 'self-drive' ? 'Self-Drive' : 'Chauffeur Driven'}\n` +
       `📅 *Pickup:* ${bookingDetails.pickupDate} @ ${bookingDetails.pickupTime}\n` +
@@ -189,6 +191,34 @@ export default function Booking() {
                         }`}
                       >
                         Chauffeur Driven
+                      </button>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="block text-[10px] font-button uppercase tracking-widest text-luxuryBlack/60 mb-2 font-semibold">Transmission Preference</label>
+                    <div className="grid grid-cols-2 gap-2">
+                      <button
+                        type="button"
+                        onClick={() => setBookingDetails({ ...bookingDetails, transmission: 'manual' })}
+                        className={`font-button text-[10px] tracking-widest font-bold uppercase py-3 border rounded transition-colors ${
+                          bookingDetails.transmission === 'manual'
+                            ? 'bg-luxuryBlack text-white border-gold'
+                            : 'bg-white text-luxuryBlack border-luxuryBlack/10 hover:bg-gold/5'
+                        }`}
+                      >
+                        Manual
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setBookingDetails({ ...bookingDetails, transmission: 'automatic' })}
+                        className={`font-button text-[10px] tracking-widest font-bold uppercase py-3 border rounded transition-colors ${
+                          bookingDetails.transmission === 'automatic'
+                            ? 'bg-luxuryBlack text-white border-gold'
+                            : 'bg-white text-luxuryBlack border-luxuryBlack/10 hover:bg-gold/5'
+                        }`}
+                      >
+                        Automatic
                       </button>
                     </div>
                   </div>
@@ -380,7 +410,9 @@ export default function Booking() {
 
                   <div className="flex justify-between items-center text-sm border-b border-white/5 pb-2">
                     <span className="text-mutedText">Daily Rate:</span>
-                    <span className="text-gold font-semibold">{selectedCar.price}</span>
+                    <span className="text-gold font-semibold">
+                      ₹{(bookingDetails.transmission === 'automatic' ? selectedCar.priceAutomatic : selectedCar.priceManual).toLocaleString('en-IN')} ({bookingDetails.transmission === 'automatic' ? 'Auto' : 'Manual'})
+                    </span>
                   </div>
 
                   <div className="flex justify-between items-center text-sm border-b border-white/5 pb-2">
