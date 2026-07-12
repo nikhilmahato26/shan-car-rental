@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Phone, Calendar, MessageCircle, ArrowRight } from 'lucide-react';
+import { Phone, Calendar, MessageCircle, ArrowRight, Instagram } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { siteData } from '../../data/siteData';
 
@@ -92,6 +92,16 @@ export default function Hero() {
             >
               <MessageCircle size={14} className="text-green-500 fill-green-500" />
               <span>WhatsApp</span>
+            </a>
+
+            <a
+              href={siteData.contact.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border border-white/20 hover:border-gold bg-white/5 hover:bg-gold/5 text-white font-button text-xs font-bold tracking-widest px-8 py-4 rounded uppercase transition-all duration-300 flex items-center space-x-2 backdrop-blur-sm"
+            >
+              <Instagram size={14} className="text-gold" />
+              <span>Instagram</span>
             </a>
 
             <a
