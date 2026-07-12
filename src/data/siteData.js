@@ -164,7 +164,7 @@ export const siteData = {
       price: "₹2,300 - ₹2,700",
       priceManual: 2300,
       priceAutomatic: 2700,
-      image: "https://5.imimg.com/data5/HX/OP/GLADMIN-13487668/maruti-ertiga-cat.png",
+      image: "https://imgd-ct.aeplcdn.com/1056x660/n/c6es93a_1572125.jpg?q=80",
       tag: "Best Seller"
     },
     {
@@ -232,7 +232,7 @@ export const siteData = {
       price: "₹1,100 - ₹1,500",
       priceManual: 1100,
       priceAutomatic: 1500,
-      image: "https://motorworldgroupsxm.com/wp-content/uploads/grand-i10-sedan-website.png",
+      image: "https://imgd.aeplcdn.com/664x374/n/cn8vnra_1420181.jpg?q=80",
       tag: "Easy Driving"
     },
     {
