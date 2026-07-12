@@ -46,7 +46,7 @@ export default function VehicleCard({ car }) {
             <span className="text-[10px] font-button uppercase tracking-widest text-gold font-bold">
               {car.type}
             </span>
-            <div className="flex flex-col items-end text-xs font-bold text-gold font-heading leading-tight">
+            <div className="flex flex-col items-end text-sm font-bold text-luxuryBlack font-body leading-tight">
               <span>Manual: ₹{car.priceManual.toLocaleString('en-IN')}/d</span>
               <span className="mt-0.5">Auto: ₹{car.priceAutomatic.toLocaleString('en-IN')}/d</span>
             </div>

@@ -130,7 +130,7 @@ export const siteData = {
       price: "₹1,200 - ₹1,500",
       priceManual: 1200,
       priceAutomatic: 1500,
-      image: "/src/assets/images/car_swift.png",
+      image: "https://avgmotors.co.in/wp-content/uploads/2022/03/Pearl-Arctic-White-2-876x535.png",
       tag: "Best Value"
     },
     {
@@ -147,7 +147,7 @@ export const siteData = {
       price: "₹1,300 - ₹1,600",
       priceManual: 1300,
       priceAutomatic: 1600,
-      image: "/src/assets/images/car_baleno.png",
+      image: "https://www.ddmotors.in/all-images/car-modal-img/agallery_1771484870_2.png",
       tag: "Popular"
     },
     {
@@ -164,7 +164,7 @@ export const siteData = {
       price: "₹2,300 - ₹2,700",
       priceManual: 2300,
       priceAutomatic: 2700,
-      image: "/src/assets/images/car_ertiga.png",
+      image: "https://5.imimg.com/data5/HX/OP/GLADMIN-13487668/maruti-ertiga-cat.png",
       tag: "Best Seller"
     },
     {
@@ -198,7 +198,7 @@ export const siteData = {
       price: "₹3,000 - ₹3,500",
       priceManual: 3000,
       priceAutomatic: 3500,
-      image: "/src/assets/images/car_innova.png",
+      image: "https://images.overdrive.in/wp-content/uploads/2023/05/Untitled-design-10-900x506.png",
       tag: "VIP Choice"
     },
     {
@@ -215,7 +215,7 @@ export const siteData = {
       price: "₹2,500 - ₹3,000",
       priceManual: 2500,
       priceAutomatic: 3000,
-      image: "/src/assets/images/car_creta.png",
+      image: "https://dwarakahyundai.com/wp-content/uploads/2024/09/Atlas-White-5.jpg",
       tag: "New Arrival"
     },
     {
@@ -232,7 +232,7 @@ export const siteData = {
       price: "₹1,100 - ₹1,500",
       priceManual: 1100,
       priceAutomatic: 1500,
-      image: "/src/assets/images/car_grandi10.png",
+      image: "https://motorworldgroupsxm.com/wp-content/uploads/grand-i10-sedan-website.png",
       tag: "Easy Driving"
     },
     {
