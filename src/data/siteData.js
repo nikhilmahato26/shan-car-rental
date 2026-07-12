@@ -8,7 +8,8 @@ export const siteData = {
     email: "sushant.kotkar12@gmail.com",
     address: "923/23, Near Rashtoli Temple, Socorro, Porvorim, Bardez, Goa",
     addressShort: "Porvorim, Goa",
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3843.8340156828555!2d73.818816!3d15.545192!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfeb3c33ab46df%3A0xe9f7ee3f2ec4df3e!2sSocorro%2C%20Porvorim%2C%20Goa!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3843.8340156828555!2d73.818816!3d15.545192!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfeb3c33ab46df%3A0xe9f7ee3f2ec4df3e!2sSocorro%2C%20Porvorim%2C%20Goa!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
+    instagram: "https://www.instagram.com/shan_car_rental?igsh=MWFod2Jnbm9laTN0bw=="
   },
   services: [
     { id: "airport-pickup", name: "Airport Pickup", desc: "Premium pickup service from Mopa (GOX) or Dabolim (GOI) airports." },
