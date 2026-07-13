@@ -252,6 +252,23 @@ export const siteData = {
       priceAutomatic: 1500,
       image: "/src/assets/images/car_i20.png",
       tag: "Sporty Premium"
+    },
+    {
+      id: "maruti-suzuki-fronx",
+      name: "Maruti Suzuki Fronx",
+      type: "Premium Crossover",
+      seats: 5,
+      bags: 2,
+      transmission: "Manual / Automatic",
+      fuel: "Petrol",
+      ac: "Automatic Climate Control",
+      idealFor: ["Couples", "City Travel", "Goa Exploration"],
+      desc: "A stylish and modern crossover SUV offering the perfect blend of agility, comfort, and advanced features for a premium driving experience in Goa.",
+      price: "₹1,500 - ₹1,800",
+      priceManual: 1500,
+      priceAutomatic: 1800,
+      image: "https://imgd.aeplcdn.com/664x374/n/cw/ec/130591/fronx-exterior-right-front-three-quarter-109.jpeg?isig=0&q=80",
+      tag: "New Arrival"
     }
   ]
 };
